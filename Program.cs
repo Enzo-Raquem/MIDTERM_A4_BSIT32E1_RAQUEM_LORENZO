@@ -1,5 +1,5 @@
 using Microsoft.EntityFrameworkCore;
-using MIDTERM_A4_BSIT32E1_CLIMACO_ALEXA.Data;
+using MIDTERM_A4_BSIT32E1_RAQUEM_LORENZO.Data;
 
 var builder = WebApplication.CreateBuilder(args);
 

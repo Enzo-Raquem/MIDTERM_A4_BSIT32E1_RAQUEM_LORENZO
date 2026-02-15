@@ -1,4 +1,4 @@
-namespace MIDTERM_A4_BSIT32E1_CLIMACO_ALEXA.Models;
+namespace MIDTERM_A4_BSIT32E1_RAQUEM_LORENZO.Models;
 
 public class QuoteDto
 {

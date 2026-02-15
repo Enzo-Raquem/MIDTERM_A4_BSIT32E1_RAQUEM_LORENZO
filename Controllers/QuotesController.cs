@@ -1,9 +1,9 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using MIDTERM_A4_BSIT32E1_CLIMACO_ALEXA.Data;
-using MIDTERM_A4_BSIT32E1_CLIMACO_ALEXA.Models;
+using MIDTERM_A4_BSIT32E1_RAQUEM_LORENZO.Data;
+using MIDTERM_A4_BSIT32E1_RAQUEM_LORENZO.Models;
 
-namespace MIDTERM_A4_BSIT32E1_CLIMACO_ALEXA.Controllers
+namespace MIDTERM_A4_BSIT32E1_RAQUEM_LORENZO.Controllers
 {
     [ApiController]
     [Route("[controller]")] // This makes the route /Quotes

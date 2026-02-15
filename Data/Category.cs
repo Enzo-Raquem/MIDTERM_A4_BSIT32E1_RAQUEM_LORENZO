@@ -1,13 +1,16 @@
 using System.ComponentModel.DataAnnotations;
+using System.Collections.Generic;
 
-namespace MIDTERM_A4_BSIT32E1_CLIMACO_ALEXA.Data;
-
-public class Category
+namespace MIDTERM_A4_BSIT32E1_RAQUEM_LORENZO.Data
 {
-    public int Id { get; set; }
+    public class Category
+    {
+        public int Id { get; set; }
 
-    [Required]
-    public string Name { get; set; } = string.Empty;
+        [Required]
+        public string Name { get; set; } = string.Empty;
 
-    public List<Quote> Quotes { get; set; } = new();
+        public List<Quote> Quotes { get; set; } = new();
+    }
 }
+

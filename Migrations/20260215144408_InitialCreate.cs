@@ -4,7 +4,7 @@
 
 #pragma warning disable CA1814 // Prefer jagged arrays over multidimensional
 
-namespace MIDTERM_A4_BSIT32E1_CLIMACO_ALEXA.Migrations
+namespace MIDTERM_A4_BSIT32E1_RAQUEM_LORENZO.Migrations
 {
     /// <inheritdoc />
     public partial class InitialCreate : Migration
