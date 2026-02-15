@@ -1,0 +1,6 @@
+@MIDTERM_A4_BSIT32E1_RAQUEM_LORENZO_HostAddress = http://localhost:5002
+
+GET {{MIDTERM_A4_BSIT32E1_RAQUEM_LORENZO_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
